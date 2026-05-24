@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "appId": null,
+  "appDisplayName": "PLsim",
+  "region": "prod",
+  "environmentId": "7fd3644a-a13e-e341-9b8e-133b1660654c",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "tests": {
+          "entitySetName": "plsim_tests",
+          "logicalName": "plsim_test",
+          "isHidden": false
+        },
+        "scenario_tables": {
+          "entitySetName": "plsim_scenario_tables",
+          "logicalName": "plsim_scenario_table",
+          "isHidden": false
+        },
+        "costscenarioparameter": {
+          "entitySetName": "plsim_costscenarioparameters",
+          "logicalName": "plsim_costscenarioparameter",
+          "isHidden": false
+        },
+        "financialscenario": {
+          "entitySetName": "plsim_financialscenarios",
+          "logicalName": "plsim_financialscenario",
+          "isHidden": false
+        },
+        "marketsharescenariocontrol": {
+          "entitySetName": "plsim_marketsharescenariocontrols",
+          "logicalName": "plsim_marketsharescenariocontrol",
+          "isHidden": false
+        },
+        "salesmetric": {
+          "entitySetName": "plsim_salesmetrics",
+          "logicalName": "plsim_salesmetric",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}
